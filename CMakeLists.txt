@@ -48,6 +48,10 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/ow.c
     Core/Src/ds18b20.c
     Core/Src/app.c
+    Core/Src/ili9488.c
+    Core/Src/sim800.c
+    Core/Src/uart.c
+    Core/Src/display.c
 )
 
 # Add include paths
